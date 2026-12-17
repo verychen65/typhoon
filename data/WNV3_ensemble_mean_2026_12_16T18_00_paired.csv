@@ -1,0 +1,16 @@
+# If this file contains data that relates to a time less than 1 hour ago or in the future,
+# BY USING IT YOU AGREE TO THE LEGALLY BINDING TERMS OF USE FOUND AT
+#   https://storage.googleapis.com/weathernext-public/terms-of-use.pdf
+# Any data that relates to a time 1 hour or more in the past is licensed under the
+# Creative Commons Attribution International License, Version 4.0 (CC BY 4.0).
+# BEGIN DATA
+init_time,track_id,sample,valid_time,lead_time,lead_time_hours,lat,lon,minimum_sea_level_pressure_hpa,maximum_sustained_wind_speed_knots,radius_of_maximum_winds_km,radius_34_knot_winds_ne_km,radius_34_knot_winds_se_km,radius_34_knot_winds_sw_km,radius_34_knot_winds_nw_km,radius_50_knot_winds_ne_km,radius_50_knot_winds_se_km,radius_50_knot_winds_sw_km,radius_50_knot_winds_nw_km,radius_64_knot_winds_ne_km,radius_64_knot_winds_se_km,radius_64_knot_winds_sw_km,radius_64_knot_winds_nw_km
+2026-12-16 18:00:00,IO052026,-1,2026-12-16 18:00:00,0 days 00:00:00,0,-21.1,68.4,1003.0,35.0,92.0,102.0,287.0,222.0,121.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-16 18:00:00,IO052026,-1,2026-12-17 00:00:00,0 days 06:00:00,6,-21.29,68.28,1003.8,26.7,91.76438516229375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-16 18:00:00,IO052026,-1,2026-12-17 06:00:00,0 days 12:00:00,12,-21.01,68.43,1004.5,24.7,94.28098791139327,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-16 18:00:00,IO052026,-1,2026-12-17 12:00:00,0 days 18:00:00,18,-20.57,68.55,1004.8,22.5,95.03931618360757,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-16 18:00:00,IO052026,-1,2026-12-17 18:00:00,1 days 00:00:00,24,-20.07,68.61,1006.3,21.8,93.74439983681825,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-16 18:00:00,IO052026,-1,2026-12-18 00:00:00,1 days 06:00:00,30,-19.66,68.35,1006.5,20.1,99.94479872691451,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-16 18:00:00,IO052026,-1,2026-12-18 06:00:00,1 days 12:00:00,36,-19.31,68.12,1006.9,19.5,95.81750334508936,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-16 18:00:00,IO052026,-1,2026-12-18 12:00:00,1 days 18:00:00,42,-18.85,67.46,1006.8,19.5,105.6568172242589,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-16 18:00:00,SH072026,-1,2026-12-16 18:00:00,0 days 00:00:00,0,-10.5,-165.7,1000.0,35.0,83.0,,158.0,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
