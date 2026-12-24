@@ -1,0 +1,12 @@
+# If this file contains data that relates to a time less than 1 hour ago or in the future,
+# BY USING IT YOU AGREE TO THE LEGALLY BINDING TERMS OF USE FOUND AT
+#   https://storage.googleapis.com/weathernext-public/terms-of-use.pdf
+# Any data that relates to a time 1 hour or more in the past is licensed under the
+# Creative Commons Attribution International License, Version 4.0 (CC BY 4.0).
+# BEGIN DATA
+init_time,track_id,sample,valid_time,lead_time,lead_time_hours,lat,lon,minimum_sea_level_pressure_hpa,maximum_sustained_wind_speed_knots,radius_of_maximum_winds_km,radius_34_knot_winds_ne_km,radius_34_knot_winds_se_km,radius_34_knot_winds_sw_km,radius_34_knot_winds_nw_km,radius_50_knot_winds_ne_km,radius_50_knot_winds_se_km,radius_50_knot_winds_sw_km,radius_50_knot_winds_nw_km,radius_64_knot_winds_ne_km,radius_64_knot_winds_se_km,radius_64_knot_winds_sw_km,radius_64_knot_winds_nw_km
+2026-12-24,SH082026,-1,2026-12-24 00:00:00,0 days 00:00:00,0,-14.2,-149.1,987.0,60.0,27.0,93.0,139.0,148.0,65.0,,,,,0.0,0.0,0.0,0.0
+2026-12-24,SH082026,-1,2026-12-24 06:00:00,0 days 06:00:00,6,-14.42,-149.03,992.9,44.4,52.00949227446868,121.52667177184972,144.51899548352148,111.0994589763924,91.43106032468481,4.400742327635214,2.7725606651503956,1.2325011026340125,1.3147312666415192,0.0,0.0,0.0,0.0
+2026-12-24,SH082026,-1,2026-12-24 12:00:00,0 days 12:00:00,12,-14.67,-148.98,995.4,42.3,55.94559783724855,89.81054133351674,105.62768770302196,74.63031049224591,64.51649812376044,3.6938124059343727,1.6060673108354693,3.7083049927091913,0.890205543815641,0.0,0.0,0.0,0.0
+2026-12-24,SH082026,-1,2026-12-24 18:00:00,0 days 18:00:00,18,-14.77,-148.83,998.2,37.6,55.70705385139384,58.349498315888304,64.09921943401879,48.13590297089157,43.827299641003435,1.5865369128304412,0.5985738417369402,0.32351323755459427,0.4674437879710198,0.0,0.0,0.0,0.0
+2026-12-24,SH082026,-1,2026-12-25 00:00:00,1 days 00:00:00,24,-15.03,-148.7,999.6,34.6,57.40062087434785,36.213193526660504,33.70502136874614,30.025838211288455,26.44042388247428,1.4468269750661578,1.0913355124755133,0.860842215289602,1.0215429356827244,0.0,0.0,0.0,0.0
