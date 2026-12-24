@@ -1,0 +1,11 @@
+# If this file contains data that relates to a time less than 1 hour ago or in the future,
+# BY USING IT YOU AGREE TO THE LEGALLY BINDING TERMS OF USE FOUND AT
+#   https://storage.googleapis.com/weathernext-public/terms-of-use.pdf
+# Any data that relates to a time 1 hour or more in the past is licensed under the
+# Creative Commons Attribution International License, Version 4.0 (CC BY 4.0).
+# BEGIN DATA
+init_time,track_id,sample,valid_time,lead_time,lead_time_hours,lat,lon,minimum_sea_level_pressure_hpa,maximum_sustained_wind_speed_knots,radius_of_maximum_winds_km,radius_34_knot_winds_ne_km,radius_34_knot_winds_se_km,radius_34_knot_winds_sw_km,radius_34_knot_winds_nw_km,radius_50_knot_winds_ne_km,radius_50_knot_winds_se_km,radius_50_knot_winds_sw_km,radius_50_knot_winds_nw_km,radius_64_knot_winds_ne_km,radius_64_knot_winds_se_km,radius_64_knot_winds_sw_km,radius_64_knot_winds_nw_km
+2026-12-24 06:00:00,SH082026,-1,2026-12-24 06:00:00,0 days 00:00:00,0,-14.6,-149.0,990.0,54.0,27.0,65.0,130.0,111.0,56.0,,,,,0.0,0.0,0.0,0.0
+2026-12-24 06:00:00,SH082026,-1,2026-12-24 12:00:00,0 days 06:00:00,6,-14.8,-148.62,994.0,43.5,46.329057583512395,110.20249273168788,125.91053154849145,93.72441426067996,74.52041801443035,4.8948647189812755,4.946419179956948,2.0134725056688167,1.772545375725348,0.0,0.0,0.0,0.0
+2026-12-24 06:00:00,SH082026,-1,2026-12-24 18:00:00,0 days 12:00:00,12,-14.89,-148.64,998.1,35.7,49.07842740345721,53.18194816754179,51.08570130358669,38.57286658354287,33.156114672798054,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-24 06:00:00,SH082026,-1,2026-12-25 00:00:00,0 days 18:00:00,18,-15.15,-148.56,998.1,36.0,54.27444087547733,34.428429839581305,31.130137132747873,22.004246806248734,23.998969263885332,3.55314786088088,2.663224930594697,1.8418684536548195,1.7201502425740656,0.0,0.0,0.0,0.0
