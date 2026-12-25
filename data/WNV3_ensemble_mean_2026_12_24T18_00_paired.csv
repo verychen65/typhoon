@@ -5,6 +5,4 @@
 # Creative Commons Attribution International License, Version 4.0 (CC BY 4.0).
 # BEGIN DATA
 init_time,track_id,sample,valid_time,lead_time,lead_time_hours,lat,lon,minimum_sea_level_pressure_hpa,maximum_sustained_wind_speed_knots,radius_of_maximum_winds_km,radius_34_knot_winds_ne_km,radius_34_knot_winds_se_km,radius_34_knot_winds_sw_km,radius_34_knot_winds_nw_km,radius_50_knot_winds_ne_km,radius_50_knot_winds_se_km,radius_50_knot_winds_sw_km,radius_50_knot_winds_nw_km,radius_64_knot_winds_ne_km,radius_64_knot_winds_se_km,radius_64_knot_winds_sw_km,radius_64_knot_winds_nw_km
-2026-11-24 18:00:00,CP962026,-1,2026-11-24 18:00:00,0 days,0,5.5,-166.8,1007.0,29.0,83.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-2026-11-24 18:00:00,IO972026,-1,2026-11-24 18:00:00,0 days,0,-8.0,68.6,1008.0,25.0,64.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-2026-11-24 18:00:00,IO982026,-1,2026-11-24 18:00:00,0 days,0,-10.3,78.7,1006.0,25.0,92.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-24 18:00:00,SH082026,-1,2026-12-24 18:00:00,0 days,0,-14.9,-148.9,999.0,39.0,27.0,74.0,121.0,93.0,37.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
