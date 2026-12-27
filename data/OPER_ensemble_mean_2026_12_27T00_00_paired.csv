@@ -1,0 +1,13 @@
+# If this file contains data that relates to a time less than 1 hour ago or in the future,
+# BY USING IT YOU AGREE TO THE LEGALLY BINDING TERMS OF USE FOUND AT
+#   https://storage.googleapis.com/weathernext-public/terms-of-use.pdf
+# Any data that relates to a time 1 hour or more in the past is licensed under the
+# Creative Commons Attribution International License, Version 4.0 (CC BY 4.0).
+# BEGIN DATA
+init_time,track_id,sample,valid_time,lead_time,lead_time_hours,lat,lon,minimum_sea_level_pressure_hpa,maximum_sustained_wind_speed_knots,radius_of_maximum_winds_km,radius_34_knot_winds_ne_km,radius_34_knot_winds_se_km,radius_34_knot_winds_sw_km,radius_34_knot_winds_nw_km,radius_50_knot_winds_ne_km,radius_50_knot_winds_se_km,radius_50_knot_winds_sw_km,radius_50_knot_winds_nw_km,radius_64_knot_winds_ne_km,radius_64_knot_winds_se_km,radius_64_knot_winds_sw_km,radius_64_knot_winds_nw_km
+2026-12-27,SH962026,-1,2026-12-27 00:00:00,0 days 00:00:00,0,-13.6,146.4,1005.0,25.0,37.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-27,SH962026,-1,2026-12-27 06:00:00,0 days 06:00:00,6,-14.11,146.74,1002.1,32.3,57.032089718036715,13.176568089143457,8.729284933500608,4.97535943897023,5.538488495056834,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-27,SH962026,-1,2026-12-27 12:00:00,0 days 12:00:00,12,-14.23,146.48,1003.2,30.0,57.375454298748544,0.24026300377328197,0.22358605564879092,3.5733206017574224,2.5028056782377583,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-27,SH962026,-1,2026-12-27 18:00:00,0 days 18:00:00,18,-14.46,145.93,1002.8,31.3,54.50971954044971,5.48440468955466,9.684400554139863,10.589543973309608,3.83229602911314,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-27,SH962026,-1,2026-12-28 00:00:00,1 days 00:00:00,24,-14.6,145.33,1003.5,30.6,46.61733654431745,5.387309649332568,7.339185195876625,5.050188210477657,1.4098215607710805,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-27,SH962026,-1,2026-12-28 06:00:00,1 days 06:00:00,30,-14.79,144.79,1006.0,23.8,51.32905628810872,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
