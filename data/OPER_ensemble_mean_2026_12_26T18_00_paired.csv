@@ -1,0 +1,13 @@
+# If this file contains data that relates to a time less than 1 hour ago or in the future,
+# BY USING IT YOU AGREE TO THE LEGALLY BINDING TERMS OF USE FOUND AT
+#   https://storage.googleapis.com/weathernext-public/terms-of-use.pdf
+# Any data that relates to a time 1 hour or more in the past is licensed under the
+# Creative Commons Attribution International License, Version 4.0 (CC BY 4.0).
+# BEGIN DATA
+init_time,track_id,sample,valid_time,lead_time,lead_time_hours,lat,lon,minimum_sea_level_pressure_hpa,maximum_sustained_wind_speed_knots,radius_of_maximum_winds_km,radius_34_knot_winds_ne_km,radius_34_knot_winds_se_km,radius_34_knot_winds_sw_km,radius_34_knot_winds_nw_km,radius_50_knot_winds_ne_km,radius_50_knot_winds_se_km,radius_50_knot_winds_sw_km,radius_50_knot_winds_nw_km,radius_64_knot_winds_ne_km,radius_64_knot_winds_se_km,radius_64_knot_winds_sw_km,radius_64_knot_winds_nw_km
+2026-12-26 18:00:00,SH962026,-1,2026-12-26 18:00:00,0 days 00:00:00,0,-12.6,146.1,1004.0,29.0,46.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-26 18:00:00,SH962026,-1,2026-12-27 00:00:00,0 days 06:00:00,6,-13.18,146.33,1002.3,30.9,65.4995071618661,7.664722915006492,5.639225845907522,1.878972536386857,1.280574190901714,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-26 18:00:00,SH962026,-1,2026-12-27 06:00:00,0 days 12:00:00,12,-13.79,146.31,1002.7,30.6,65.16117054897062,13.253635415333619,11.234249598197762,6.97369918440427,7.769488580391512,0.01896233142425286,0.8282787073955765,1.1856367660448701,0.04886746367145816,0.0,0.0,0.0,0.0
+2026-12-26 18:00:00,SH962026,-1,2026-12-27 12:00:00,0 days 18:00:00,18,-13.89,146.08,1002.3,30.0,59.45742842031557,3.5360241661893186,7.663158030675479,4.1466756378342176,2.836556971882563,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-26 18:00:00,SH962026,-1,2026-12-27 18:00:00,1 days 00:00:00,24,-14.07,145.62,1002.4,31.8,50.57410599962278,5.704239730024857,7.6870799378066215,3.9467899247323337,0.7631523334073154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-26 18:00:00,SH962026,-1,2026-12-28 00:00:00,1 days 06:00:00,30,-14.31,145.29,1003.2,29.2,42.914381653450874,8.298489996801523,11.852507374729447,8.173199518373268,6.152178216833133,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
